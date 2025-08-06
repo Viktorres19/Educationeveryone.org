@@ -1,0 +1,13 @@
+{
+  "name": "Education Everyone",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "watch-css": "sass --watch --update --style=compressed assets/scss/main.scss:assets/css/main.css"
+  },
+  "author": "Flake",
+  "license": "ISC",
+  "devDependencies": {
+    "sass": "^1.66.1"
+  }
+}

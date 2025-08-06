@@ -1,0 +1,16 @@
+.button, .button:hover, .button:link, .button:visited, .button:active, .button:focus {
+    padding: 13px 16px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    text-decoration: none;
+    column-gap: 12px;
+    font-size: 18px;
+    line-height: 1;
+    font-weight: 500;
+}
+a.button--accent {
+    background-color: var(--accent-color);
+    color: var(--background-color);
+}
